@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LIFT-FLOW · TONY · SEMANA 1/4 A.C 1/4 S5</title>
+<title>LIFT-FLOW · TONY · SEMANA 2/4 A.C 2/4 S5</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -147,8 +147,8 @@
     </div>
   </div>
   <div class="week">
-    <span class="chip main">Semana 1/4</span>
-    <span class="chip">A.C 1/4</span>
+    <span class="chip main">Semana 2/4</span>
+    <span class="chip">A.C 2/4</span>
     <span class="chip">S5</span>
   </div>
 </header>
@@ -180,78 +180,79 @@
 </div>
 
 <script>
-var SEMANA='SEMANA 1/4 · A.C 1/4 · S5';
+var SEMANA='SEMANA 2/4 · A.C 2/4 · S5';
 
 /* ===== DATOS DEL PROGRAMA =====
    list: [series, nombre, detalle]  ·  table: [serie, reps, carga]  ·  wod: líneas [cant, texto] */
 var DAYS=[
-{k:'DÍA 1 · LUNES',t:'Push Press + WOD EMOM',tag:'Técnica + WOD',tab:['LUN','DÍA 1'],blocks:[
+{k:'DÍA 1 · LUNES',t:'Back Push Press + O.H.S. + WOD',tag:'Técnica + WOD',tab:['LUN','DÍA 1'],blocks:[
   {kind:'mov',kl:'Movilidad',title:'Específicos — Movilidad / Estabilidad',list:[
     ['2×12/12','Jalón flexores de cadera','Liga verde · mantener 1 sg de tensión'],
     ['2×10/10','Rotaciones externas + internas de cadera','Liga · acostado'],
     ['2×10/10','Desplantes laterales','Barra chica tras nuca'],
-    ['3×10/10','Rotación de hombro lateral','Con liga'],
-    ['3×10/10','Rotación cubana de hombro','Con mancuernas'],
-    ['3×30sg','Press en rodillo','Con disco'],
-    ['3×4/4','KB press windmill'],
-    ['1×1 min','Parado de manos']]},
+    ['2×20/20sg','Hip thrust a un pie','Apoyando talón'],
+    ['2×10/10','Rotación de hombro lateral','Con liga'],
+    ['2×10/10','Rotación cubana de hombro','Con mancuernas'],
+    ['3×30sg','Press en rodillo con barra','Controlar respiración'],
+    ['2×6/6','KB press windmill'],
+    ['3×3','H.S.P.U. excéntrico','Párate de manos y baja lo más controlado posible al mat']]},
   {kind:'plio',kl:'Pliometría',title:'Pliometría',list:[
-    ['2×6','Saltos verticales consecutivos'],
+    ['2×5','Saltos verticales consecutivos','Con peso'],
     ['2×5','Saltos de longitud consecutivos']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Push Press',head:['Serie','Reps','Carga'],table:[
-    ['Búsqueda','—','Encontrar el 1RM del día'],
-    ['2 series','5','65% del 1RM']]},
-  {kind:'wod',kl:'WOD',title:'WOD — EMOM 20 min',wod:[['6–8','H.S.P.U.'],['10','Box jump over'],['6','O.H.S. (85/95 lb)'],['8','Burpees'],['1','Rest']]},
+  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Back Push Press (agarre snatch) + O.H.S.',head:['Serie','Reps','% del máx. O.H.S.'],table:[
+    ['1 serie','3+3','50%'],
+    ['1 serie','3+3','60%'],
+    ['3 series','3+3','70% (subir al 75% si se siente cómodo)']]},
+  {kind:'wod',kl:'WOD',title:'WOD — 3 rondas For Time',wod:[['2','Rope climb'],['12','DB thruster (35 lb ×2)'],['5','Wall walk'],['15','Wall ball']],
+   note:'<b>Descanso:</b> 1 min entre rondas.'},
   {kind:'prac',kl:'Práctica',title:'Práctica — 10 a 12 min',list:[
     ['','Saltos dobles'],['','Caminata de manos']],
    note:'<b>Nota:</b> no hay una técnica en especial al caminar de manos, pero es muy importante que aprendas a controlar tu respiración (zona media) para avanzar o detenerte. Y lo último, pero no menos importante: aprender a caer.'}
 ]},
 {k:'DÍA 2 · MARTES',t:'Gym — Espalda / Hombro / Pecho',tag:'Fuerza / Series',tab:['MAR','DÍA 2'],blocks:[
-  {kind:'fuerza',kl:'Principal',title:'Principal — Press de banca plano',head:['Serie','Reps','Carga'],table:[
-    ['Búsqueda','—','Encontrar el 1RM del día'],
-    ['2 series','5','60% del 1RM']]},
+  {kind:'fuerza',kl:'Principal',title:'Principal — Press de banca plano',head:['Serie','Reps','%RM'],table:[
+    ['Serie 1','5','60%'],['Serie 2','5','65%'],['4 series','5–6','70%']]},
   {kind:'gym',kl:'Pecho',title:'Pecho',list:[
     ['3×10–12','Aperturas en polea (fly)'],
-    ['3×10–12','Press inclinado con mancuernas','RIR 2']]},
+    ['3×10–12','Press inclinado con barra','RIR 2']]},
   {kind:'gym',kl:'Hombro',title:'Hombro',list:[
-    ['3×10','Back strict press','Barra · agarre abierto'],
+    ['3×10','Press militar con mancuernas','Sentado'],
     ['4×10','Pec-deck','Hombro posterior'],
     ['4×8–10','Elevaciones laterales de hombro'],
     ['3×10','Elevaciones frontales de hombro','Mancuernas']]},
   {kind:'gym',kl:'Espalda',title:'Espalda',list:[
-    ['3×8–10','Remo Pendlay'],
+    ['3×8–10','Remo en punta'],
     ['3×10','Pull over','Polea alta'],
     ['3×10–12','Jalón al pecho','Polea']]},
   {kind:'gym',kl:'Lumbar',title:'Lumbar',list:[
     ['4×10','Extensiones lumbares','Con peso']]}
 ]},
-{k:'DÍA 3 · MIÉRCOLES',t:'Tempo Power Snatch + WOD',tag:'Técnica + WOD',tab:['MIÉ','DÍA 3'],blocks:[
+{k:'DÍA 3 · MIÉRCOLES',t:'Tempo Squat Snatch + AMRAP',tag:'Técnica + WOD',tab:['MIÉ','DÍA 3'],blocks:[
   {kind:'mov',kl:'Movilidad',title:'Específicos — Movilidad / Estabilidad',list:[
     ['2×10/10','Jalón flexores de cadera','Liga verde'],
     ['2×15','Extensión de cadera en mariposa','Con peso en rodillas'],
     ['2×20/20','Hip thrust a un pie','Apoyando talón'],
-    ['2×8/8','Step up','Lo más alto posible · bajar controlado'],
+    ['2×20/20','Dorsiflexión de tobillo','Con liga'],
+    ['2×8/8','Step up','Bajar controlado · banco 24/30°'],
     ['2×10','Press de hombro con liga chica a 90°','Buscar el empuje de escápulas'],
     ['2×8','Elevaciones de hombro en "Y"'],
-    ['2×20/20sg','Bird dog (plancha alta)'],
-    ['2×10','Back press con liga / tubo','Agarre abierto']]},
+    ['2×10','Dislocación de hombro con tubo','Boca abajo'],
+    ['3×5','Sott press']]},
   {kind:'plio',kl:'Pliometría',title:'Pliometría',list:[
     ['2×10/10','Saltos laterales a un pie','Colocar un tubo en el suelo'],
-    ['2×5','Box jump','Altura de medio muslo · buscar caer controlado']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Tempo Power Snatch',head:['Serie','Reps','Carga'],table:[
+    ['2×8','Box jump','Altura de medio muslo · buscar caer controlado']]},
+  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Tempo Squat Snatch',head:['Serie','Reps','Carga'],table:[
     ['Series 1–8','3','Ir subiendo peso progresivamente']],
-   note:'<b>Tempo:</b> subir lentamente hasta la altura de la cadera, enderezar el torso y entonces ejecutar el snatch.'},
-  {kind:'wod',kl:'WOD',title:'WOD',sub:[
-    {s:'3 rondas — A',w:[['20','Wall ball (16 lb)'],['5','Wall walk'],['10','Peso muerto (195 lb)']],rest:'Descanso 3 min al terminar'},
-    {s:'3 rondas — B',w:[['20','DB thruster'],['150 m','Air ski'],['10','Power clean (135/125 lb)']]}]}
+   note:'<b>Tempo:</b> subir lentamente hasta la altura de la cadera, enderezar el torso y entonces realizar el snatch.'},
+  {kind:'wod',kl:'WOD',title:'WOD — A.M.R.A.P. 15 min',wod:[['8','Power snatch (95 lb)'],['8','Burpees over the bar'],['200 m','Row']]}
 ]},
-{k:'DÍA 4 · JUEVES',t:'Back Squat (ATG)',tag:'Fuerza',tab:['JUE','DÍA 4'],blocks:[
+{k:'DÍA 4 · JUEVES',t:'Front Squat (ATG)',tag:'Fuerza',tab:['JUE','DÍA 4'],blocks:[
   {kind:'mov',kl:'Estabilidad',title:'Estabilidad',list:[
     ['2×5/5','Pistol squat','Bajar lo más controlado posible · apoyo en cajón'],
     ['2×8/8','Extensión de cuádriceps en máquina','Unilateral · 45–35°'],
     ['2×8/8','Curl femoral nórdico','Busca quien te ayude o un apoyo']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Back Squat (ATG) — Tempo 2-1',head:['Serie','Reps','%RM'],table:[
-    ['Serie 1','5','60%'],['Serie 2','5','65%'],['Series 3–5','5','70% (RIR 1)']]},
+  {kind:'fuerza',kl:'Fuerza',title:'Front Squat (ATG) — Tempo 2-1',head:['Serie','Reps','%RM'],table:[
+    ['Serie 1','5','60%'],['Serie 2','5','65%'],['3 series','5','70% (RIR 1)']]},
   {kind:'gym',kl:'Series',title:'Series',list:[
     ['4×8–10','Sentadilla en péndulo'],
     ['3×8/8','Cossack squat'],
@@ -264,7 +265,7 @@ var DAYS=[
     ['3×1 min','Plancha baja con peso'],
     ['2×10/10','Press Pallof']]}
 ]},
-{k:'DÍA 5 · VIERNES',t:'Jerk Balance + Hang Snatch + Chipper',tag:'Técnica + WOD',tab:['VIE','DÍA 5'],blocks:[
+{k:'DÍA 5 · VIERNES',t:'Back Push Press + O.H.S. + For Time',tag:'Técnica + WOD',tab:['VIE','DÍA 5'],blocks:[
   {kind:'mov',kl:'Movilidad',title:'Movilidad / Estabilidad',list:[
     ['2×12/12','Dorsiflexión de tobillos','Liga + peso'],
     ['2×10/10','Jalón flexores de cadera','Liga · mantener 1 sg en tensión'],
@@ -275,14 +276,13 @@ var DAYS=[
     ['2×5','H.S.P.U. negativas']]},
   {kind:'plio',kl:'Calentamiento',title:'Calentamiento específico',list:[
     ['3×5+5','Tall clean + jerk balance','Mandar video']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Fuerza / Técnica — Jerk Balance (ambos pies)',head:['Serie','Reps','%RM'],table:[
-    ['4 series','3/3','50%']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Hang Snatch → Power Snatch',head:['Serie','Reps','Carga'],table:[
-    ['Serie 1','3','60% del máximo de la semana pasada'],
-    ['Series 2–4','3','70% del máximo de la semana pasada']],
-   note:'<b>Mandar video</b> de las series al 70%.'},
-  {kind:'wod',kl:'WOD',title:'WOD — Chipper · For Time (T.C. 22 min)',wod:[
-    ['30','D.L. (205/185 lb)'],['800 m','Run'],['25','Pull up'],['20','Power clean (135/115 lb)'],['600 m','Run'],['20','T2B'],['15','Snatch (95/75 lb)'],['400 m','Run'],['15','H.S.P.U.']]}
+  {kind:'fuerza',kl:'Fuerza',title:'Fuerza / Técnica — Back Push Press (agarre snatch) + O.H.S.',head:['Serie','Reps','%RM'],table:[
+    ['1 serie','3+3','50%'],
+    ['1 serie','3+3','60%'],
+    ['1 serie','3+3','70%'],
+    ['3 series','2+2','75%']]},
+  {kind:'wod',kl:'WOD',title:'WOD — For Time · 4 rondas',wod:[['12','Hang squat clean (125 lb)'],['10','Burpees'],['10','Push press'],['10','Burpees'],['8','Thruster']],
+   note:'<b>Descanso:</b> 2 min entre rondas.'}
 ]},
 {k:'DÍA 6 · SÁBADO',t:'Gym — Espalda / Hombro / Pecho',tag:'Fuerza / Series',tab:['SÁB','DÍA 6'],blocks:[
   {kind:'gym',kl:'Pecho',title:'Pecho',list:[
@@ -292,11 +292,12 @@ var DAYS=[
   {kind:'gym',kl:'Hombro',title:'Hombro',list:[
     ['3×10','Press militar con barra','De pie'],
     ['4×10','Jalón al mentón con barra','Agarre cerrado'],
-    ['4×10','Pec-deck','Hombro posterior'],
-    ['3×10','Elevaciones laterales de hombro','Buscar un peso con el que no haya dolor'],
-    ['3×10','Elevaciones frontales de hombro','Disco']]},
+    ['4×10','Pec-deck','Hombro posterior']]},
   {kind:'gym',kl:'Espalda',title:'Espalda',list:[
     ['4×10','Pull over','Polea alta']]},
+  {kind:'gym',kl:'Hombro',title:'Hombro — Elevaciones',list:[
+    ['3×10','Elevaciones laterales de hombro','Buscar un peso con el que no haya dolor'],
+    ['3×10','Elevaciones frontales de hombro','Disco']]},
   {kind:'gym',kl:'Lumbar / Core',title:'Lumbar / Core',list:[
     ['3×10','Extensiones lumbares','Con peso'],
     ['3×20','KB twist']]},
