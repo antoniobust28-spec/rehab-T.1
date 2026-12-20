@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LIFT-FLOW · TONY · SEMANA 4/4 A.C 4/4 S5</title>
+<title>LIFT-FLOW · TONY · SEMANA 1/4 A.J 1/4 S6</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -147,9 +147,9 @@
     </div>
   </div>
   <div class="week">
-    <span class="chip main">Semana 4/4</span>
-    <span class="chip">A.C 4/4</span>
-    <span class="chip">S5</span>
+    <span class="chip main">Semana 1/4</span>
+    <span class="chip">A.J 1/4</span>
+    <span class="chip">S6</span>
   </div>
 </header>
 
@@ -174,50 +174,53 @@
 </div>
 
 <script>
-var SEMANA='SEMANA 4/4 · A.C 4/4 · S5';
+var SEMANA='SEMANA 1/4 · A.J 1/4 · S6';
 
 /* ===== DATOS DEL PROGRAMA =====
    list: [series, nombre, detalle]  ·  table: [serie, reps, carga]  ·  wod: líneas [cant, texto] */
 var DAYS=[
-{k:'DÍA 1 · LUNES',t:'Snatch Balance + WOD',tag:'Técnica + WOD',tab:['LUN','DÍA 1'],blocks:[
+{k:'DÍA 1 · LUNES',t:'Hang Squat Snatch + WOD',tag:'Técnica + WOD',tab:['LUN','DÍA 1'],blocks:[
   {kind:'mov',kl:'Movilidad',title:'Específicos — Movilidad / Estabilidad',list:[
     ['2×12/12','Jalón flexores de cadera','Liga verde · mantener 1 sg de tensión'],
-    ['2×10/10','Rotaciones externas + internas de cadera','Liga + rodillo · sentado'],
+    ['2×10/10','Rotaciones externas','Liga + rodillo · sentado'],
     ['2×8/8','Desplantes laterales','Barra chica tras nuca'],
     ['2×30/30sg','Hip thrust a un pie','Apoyando talón · sobre suelo'],
     ['2×10/10','Rotación de hombro lateral','Con liga roja'],
-    ['2×10/10','Rotación cubana de hombro','Con mancuernas · acostado'],
-    ['2×30sg','Press en rodillo con barra','Agarre abierto · solo controlar respiración'],
+    ['2×10/10','Rotación cubana de hombro','Con liga'],
+    ['2×30sg','Press en rodillo con disco'],
     ['2×5/5','KB press windmill'],
-    ['3×3','H.S.P.U. excéntrico','Párate de manos y baja lo más controlado posible al mat']]},
+    ['2×8','Escapular pull up'],
+    ['3×3','H.S.P.U. excéntrico','Párate de manos y baja lo más controlado posible al mat, para después subir']]},
   {kind:'plio',kl:'Pliometría',title:'Pliometría',list:[
     ['2×5','Saltos verticales consecutivos','Con peso (mancuernas 15 lb × 2)'],
     ['2×5','Saltos de longitud consecutivos']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Snatch Balance (% del mejor snatch)',head:['Serie','Reps','%RM'],table:[
+  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Hang Squat Snatch (% del mejor snatch)',head:['Serie','Reps','%RM'],table:[
     ['1 serie','4','60%'],
     ['1 serie','4','65%'],
     ['1 serie','3','70%'],
-    ['1 serie','3','80%'],
-    ['2 series','3','85%']]},
-  {kind:'wod',kl:'WOD',title:'WOD — 21-15-9 · Time cap 28 min',wod:[['','Peso muerto (205 lb)'],['','Burpees over the bar'],['','Cal row']]},
+    ['3 series','3','80%']]},
+  {kind:'wod',kl:'WOD',title:'WOD — Time cap 28 min',sub:[
+    {s:'21-15-9',w:[['','Power snatch (85 lb)'],['','T2B'],['','Cal row']],rest:'Rest 2 min'},
+    {s:'15-9-6',w:[['','Squat snatch (75 lb)'],['','Box jump over'],['','Cal air ski']]}]},
   {kind:'prac',kl:'Práctica',title:'Práctica — 10 a 12 min',list:[
     ['','Saltos dobles'],['','Caminata de manos'],['','Pull up mariposa']],
    note:'<b>Nota:</b> practica alguno de estos 3 movimientos.'}
 ]},
 {k:'DÍA 2 · MARTES',t:'Gym — Espalda / Pecho',tag:'Fuerza / Series',tab:['MAR','DÍA 2'],blocks:[
   {kind:'fuerza',kl:'Principal',title:'Principal — Press de banca plano',head:['Serie','Reps','%RM'],table:[
-    ['1 serie','6','60%'],['1 serie','6','65%'],['1 serie','5','70%'],['2 series','5','73%']]},
+    ['1 serie','6','60%'],['1 serie','5','65%'],['1 serie','4','70%'],['1 serie','4','75%'],['2 series','4–5','80%'],['1 serie','10','63%']]},
   {kind:'gym',kl:'Pecho',title:'Pecho',list:[
     ['3×10–12','Press inclinado con barra','RIR 2'],
     ['3×10–12','Aperturas en polea (fly)','De arriba hacia abajo']]},
   {kind:'gym',kl:'Espalda',title:'Espalda',list:[
     ['3×8–10','Remo en punta'],
     ['3×10','Pull over','Polea alta'],
-    ['3×10–12','Jalón en polea al pecho','RIR 1']]},
+    ['3×10–12','Jalón en polea al pecho','RIR 1'],
+    ['3×8','Remo en polea sentado','Agarre abierto']]},
   {kind:'gym',kl:'Lumbar',title:'Lumbar',list:[
     ['4×10','Extensiones lumbares','Con peso']]}
 ]},
-{k:'DÍA 3 · MIÉRCOLES',t:'Hang Squat Clean + Split Jerk + AMRAP',tag:'Técnica + WOD',tab:['MIÉ','DÍA 3'],blocks:[
+{k:'DÍA 3 · MIÉRCOLES',t:'Tempo Squat Clean + Split Jerk + AMRAP',tag:'Técnica + WOD',tab:['MIÉ','DÍA 3'],blocks:[
   {kind:'mov',kl:'Movilidad',title:'Específicos — Movilidad / Estabilidad',list:[
     ['2×10/10','Jalón tibial','Con liga'],
     ['2×15','Extensión de cadera en mariposa','Con peso en rodillas'],
@@ -227,47 +230,51 @@ var DAYS=[
     ['2×10','Press de hombro con liga chica a 90°','Buscar el empuje de escápulas'],
     ['2×8','Elevaciones de hombro en "Y"'],
     ['2×10','Dislocación de hombro con tubo','Boca abajo'],
+    ['2×10','Escapular push up'],
     ['3×5','Sott press']]},
   {kind:'plio',kl:'Pliometría',title:'Pliometría / Estabilidad',list:[
     ['2×30/30sg','Sentadilla isométrica a un pie','Sobre pared'],
-    ['2×10/10','Saltos laterales a un pie','Colocar un tubo en el suelo'],
-    ['4×3','Box jump','Altura progresiva · buscar lo más alto posible']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Hang Squat Clean + Split Jerk',head:['Serie','Reps','Carga'],table:[
-    ['Hasta encontrar','2','2 RM'],
-    ['3 series','2','70% del 2 RM']]},
-  {kind:'wod',kl:'WOD',title:'WOD — A.M.R.A.P. 15 min',sub:[
-    {s:'Contar los rounds terminados',w:[['400 m','Run'],['2 rounds','Cindy (5 pull up · 10 push up · 15 air squat)']],rest:'Rest 1 min'}]}
+    ['2×10/10','Saltos verticales a un pie consecutivos','Lo más alto posible'],
+    ['4×5','Box jump','ATG']]},
+  {kind:'plio',kl:'Calentamiento',title:'Calentamiento específico',list:[
+    ['3×4+4','Tall clean + jerk balance']]},
+  {kind:'fuerza',kl:'Fuerza',title:'Técnica / Fuerza — Tempo Squat Clean + Split Jerk',head:['Serie','Reps','Carga'],table:[
+    ['Hasta encontrar','—','1 RM'],
+    ['3 series','3','65% del 1 RM']]},
+  {kind:'wod',kl:'WOD',title:'WOD — A.M.R.A.P. 20 min',wod:[['12','Wall ball (unbroken)'],['10','Burpee pull up'],['8','H.S.P.U.'],['50','D.U.']]}
 ]},
-{k:'DÍA 4 · JUEVES',t:'Back Squat (ATG)',tag:'Fuerza',tab:['JUE','DÍA 4'],blocks:[
+{k:'DÍA 4 · JUEVES',t:'Front Squat (ATG)',tag:'Fuerza',tab:['JUE','DÍA 4'],blocks:[
   {kind:'mov',kl:'Estabilidad',title:'Estabilidad',list:[
     ['2×5','Curl nórdico de cuádriceps','Peso en el pecho'],
-    ['2×5','Curl nórdico femoral','Buscar apoyo']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Back Squat (ATG) — Tempo 3-1',head:['Serie','Reps','%RM'],table:[
-    ['1 serie','5','60%'],['1 serie','5','65%'],['1 serie','5','70%'],['3 series','5','73%']]},
+    ['2×5','Curl nórdico femoral','Buscar apoyo'],
+    ['2×10/10','Desplantes apoyando punta del pie']]},
+  {kind:'fuerza',kl:'Fuerza',title:'Front Squat (ATG) — Tempo 3-1',head:['Serie','Reps','%RM'],table:[
+    ['1 serie','5','60%'],['1 serie','5','65%'],['1 serie','5','70%'],['3 series','5','75%']]},
   {kind:'gym',kl:'Series',title:'Series',list:[
-    ['3×8/8','Sentadilla búlgara','Barra tras nuca'],
-    ['3×8–10','Deficit deadlift','68% · RIR 1'],
-    ['3×10','Empuje en prensa']]},
+    ['3×12/12','Sentadilla búlgara','Con mancuerna'],
+    ['3×8–10','Peso muerto','72% · RIR 1'],
+    ['4×8–10','Empuje en prensa']]},
   {kind:'gym',kl:'Complemento',title:'Complemento',list:[
     ['3×12–15','Calf raises','Máquina o Smith'],
-    ['4×10','Curl femoral en máquina','Sentado'],
+    ['4×10','Curl femoral en máquina','Tumbado'],
     ['3×10','Abducción de caderas','Máquina de aductores']]},
   {kind:'rec',kl:'Core',title:'Core',list:[
     ['3×1 min','Plancha baja con peso'],
     ['2×10/10','Press Pallof']]}
 ]},
-{k:'DÍA 5 · VIERNES',t:'Power Snatch + Snatch Balance + WOD',tag:'Técnica + WOD',tab:['VIE','DÍA 5'],blocks:[
+{k:'DÍA 5 · VIERNES',t:'Squat Snatch + Snatch Balance + AMRAP',tag:'Técnica + WOD',tab:['VIE','DÍA 5'],blocks:[
   {kind:'mov',kl:'Movilidad',title:'Movilidad / Estabilidad',list:[
     ['2×12/12','Dorsiflexión de tobillos','Liga + peso'],
     ['2×10/10','Jalón flexores de cadera','Liga · mantener 1 sg en tensión'],
     ['2×10/10','Rotación interna de cadera','Liga + rodillo · sentado'],
     ['2×40/40sg','Plancha lateral sobre banco','Apoyar parte interna'],
     ['2×10','Back press con tubo','Boca abajo'],
-    ['2×5','Sott press'],
+    ['2×5','Sott press','Barra 45 lb'],
+    ['2×10','Escapular push up'],
     ['2×5','H.S.P.U. negativas']]},
   {kind:'plio',kl:'Calentamiento',title:'Calentamiento específico',list:[
-    ['3×5+5','Muscle clean + jerk balance','Mandar video']]},
-  {kind:'fuerza',kl:'Fuerza',title:'Fuerza / Técnica — Power Snatch + Snatch Balance',head:['Serie','Reps','%RM'],table:[
+    ['2×3+3','Tall snatch + drop snatch']]},
+  {kind:'fuerza',kl:'Fuerza',title:'Fuerza / Técnica — Squat Snatch + Snatch Balance',head:['Serie','Reps','%RM'],table:[
     ['1 serie','3+2','50%'],
     ['1 serie','2+2','60%'],
     ['4 series','2+2','70%']]},
@@ -275,7 +282,8 @@ var DAYS=[
     ['4×8–10','Press de banca con mancuernas','Subir peso progresivamente'],
     ['3×10','Aperturas con mancuernas (pecho fly)','Banca plano'],
     ['3×10','Press inclinado con mancuernas']]},
-  {kind:'wod',kl:'WOD',title:'WOD — 3 rondas',wod:[['10','H.S.P.U.'],['50','S.U.'],['10','Pull up'],['50','S.U.'],['10','Box jump over'],['50','S.U.']]}
+  {kind:'wod',kl:'WOD',title:'WOD — A.M.R.A.P. 18 min',wod:[['4','DB snatch (45 lb)'],['3','Burpees over the DB']],
+   note:'<b>Nota:</b> sube 2 reps cada ronda terminada.'}
 ]},
 {k:'DÍA 6 · SÁBADO',t:'Gym — Espalda / Hombro',tag:'Fuerza / Series',tab:['SÁB','DÍA 6'],blocks:[
   {kind:'gym',kl:'Hombro',title:'Hombro',list:[
@@ -334,12 +342,12 @@ function renderBlock(b){
   return '<section class="block k-'+b.kind+'"><div class="b-head"><span class="b-kind">'+esc(b.kl)+'</span><span class="b-title">'+esc(b.title)+'</span></div><div class="b-body">'+body+'</div></section>';
 }
 var MSGS=[
-['Día 1 · Paciencia','Empieza la semana con calma','Hoy toca construir base: movilidad, control y técnica. No tengas prisa por levantar pesado; cada repetición bien hecha en el snatch balance es una inversión. Respira, baja con control y confía en el proceso.','PACIENCIA'],
+['Día 1 · Paciencia','Empieza la semana con calma','Hoy toca construir base: movilidad, control y técnica. No tengas prisa por levantar pesado; cada repetición bien hecha en el hang squat snatch es una inversión. Respira, baja con control y confía en el proceso.','PACIENCIA'],
 ['Día 2 · Constancia','Hoy se construye fuerza','El press de banca y la espalda se ganan serie a serie. Quizá hoy no sea tu mejor día, pero aparecer ya es la victoria. Controla el movimiento, deja una o dos repeticiones en reserva y suma.','CONSTANCIA'],
-['Día 3 · Valentía','Busca tu 2 RM sin miedo','Hoy te toca medirte con una carga que te reta. Prepárate bien, confía en tu técnica y atrévete. Si no sale, aprendes; si sale, creces. Y en el AMRAP, mantén tu ritmo: es una carrera contigo mismo.','VALENTÍA'],
-['Día 4 · Disciplina','Las piernas se forjan hoy','Back squat profundo, tempo lento y mucho control. Es el día que nadie ve pero que te sostiene todo el año. Baja despacio, sube fuerte y cuida tus rodillas y tobillos en cada repetición.','DISCIPLINA'],
-['Día 5 · Resiliencia','Técnica, y a darlo todo','Hoy mezclas precisión y esfuerzo. Haz bien el power snatch y luego deja que el WOD te rete. La resiliencia no es no cansarse, es seguir moviéndote con buena técnica cuando cuesta.','RESILIENCIA'],
-['Día 6 · Gratitud','Cierra la semana con orgullo','Llegaste al final de la semana y del bloque. Cuida tus hombros, escucha tu cuerpo y disfruta el trabajo. Mira cuánto has avanzado en estabilidad y movilidad: tú lo hiciste posible.','GRATITUD']];
+['Día 3 · Valentía','Busca tu 1 RM sin miedo','Hoy te toca medirte con una carga que te reta. Prepárate bien, confía en tu técnica y atrévete. Si no sale, aprendes; si sale, creces. Y en el AMRAP, mantén tu ritmo: es una carrera contigo mismo.','VALENTÍA'],
+['Día 4 · Disciplina','Las piernas se forjan hoy','Front squat profundo, tempo lento y mucho control. Es el día que nadie ve pero que te sostiene todo el año. Baja despacio, sube fuerte y cuida tus rodillas y tobillos en cada repetición.','DISCIPLINA'],
+['Día 5 · Resiliencia','Técnica, y a darlo todo','Hoy mezclas precisión y esfuerzo. Haz bien el squat snatch y luego deja que el WOD te rete. La resiliencia no es no cansarse, es seguir moviéndote con buena técnica cuando cuesta.','RESILIENCIA'],
+['Día 6 · Gratitud','Cierra la semana con orgullo','Llegaste al final de la semana. Cuida tus hombros, escucha tu cuerpo y disfruta el trabajo. Mira cuánto has avanzado en estabilidad y movilidad: tú lo hiciste posible.','GRATITUD']];
 function msgHTML(i){var m=MSGS[i];return '<div class="msg"><div class="k">'+esc(m[0]).toUpperCase()+'</div><h2>'+esc(m[1])+'</h2><p>'+esc(m[2])+'</p><div class="tri">'+esc(m[3])+'</div></div>';}
 (function build(){
   var tabs=document.getElementById('tabs'),panels=document.getElementById('panels');
